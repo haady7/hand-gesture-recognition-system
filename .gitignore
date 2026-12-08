@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.DS_Store
+models/mp_hand_gesture/
+models/*.keras
+models/*.h5
